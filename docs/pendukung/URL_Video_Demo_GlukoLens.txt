@@ -1,0 +1,68 @@
+URL VIDEO DEMO PERANGKAT LUNAK
+==============================
+
+Nama Perangkat Lunak : GlukoLens - AI Diabetes Nutrition Tracker
+Versi                : 1.0.0
+Tim Pengembang       : TIM SAHATE (GEMASTIK 2026)
+Anggota              : Hasan Al-Fatih, R Firaz Fawwaz Kartanagara
+
+
+URL VIDEO DEMO
+--------------
+
+[ISIAN WAJIB - Ganti URL di bawah ini dengan URL video demo yang sudah diunggah]
+
+URL YouTube / Google Drive / Platform Video Lainnya:
+>> https://[MASUKKAN_URL_VIDEO_DEMO_DI_SINI]
+
+
+KETERANGAN VIDEO
+----------------
+
+Durasi          : [±X menit]
+Platform Upload : [YouTube / Google Drive / OneDrive / dll]
+Format Video    : MP4 (resolusi minimal 720p)
+Bahasa          : Bahasa Indonesia
+
+Konten yang ditampilkan dalam video demo:
+1. Intro & Pembukaan Aplikasi GlukoLens
+2. Proses Registrasi Akun & Medical Profiling Wizard (7 langkah)
+3. Dashboard Utama - Dual Circular Progress Ring
+4. Demonstrasi AI Food Scanner (scan makanan nyata)
+5. Hasil Analisis Nutrisi + Warning Level
+6. Habit Tracker & Streak Counter
+7. Laporan Mingguan & Grafik Analitik
+8. Modul Edukasi (GI Database, Resep, Artikel)
+9. Kalkulator Risiko FINDRISC
+10. Pengaturan Notifikasi Cerdas
+11. Fitur Smoking Cessation Tracker
+12. Penutup & Closing
+
+
+INFORMASI TAMBAHAN
+------------------
+
+Executable / Distribusi APK:
+Perangkat lunak GlukoLens didistribusikan dalam format APK (Android Package)
+untuk platform Android versi 5.0 (API Level 21) ke atas.
+
+File APK: GlukoLens_v1.0.0.apk
+[ISIAN WAJIB - Lampirkan file APK atau tuliskan URL unduhan APK di bawah ini]
+
+URL Unduhan APK:
+>> https://[MASUKKAN_URL_UNDUHAN_APK_DI_SINI]
+
+(atau lampirkan file APK secara langsung bersama dokumen ini)
+
+
+CATATAN
+-------
+
+- Pastikan video demo bersifat PUBLIC atau UNLISTED agar dapat diakses oleh juri.
+- Pastikan link APK dapat diakses tanpa perlu login/autentikasi.
+- Durasi video demo disarankan antara 5-10 menit.
+
+
+---
+TIM SAHATE - GEMASTIK 2026
+Tanggal: 17 Agustus 2026
