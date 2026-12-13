@@ -6,7 +6,7 @@ import '../models/user_profile.dart';
 
 class GeminiAIService {
   // Official Google AI Studio API Key
-  static String apiKey = 'AQ.Ab8RN6KiNwd5gAz2mjPwWGxL4kmwNQlShkLlAJpqQm3qhXcudQ';
+  static const String apiKey = String.fromEnvironment('GEMINI_API_KEY');
 
   // Candidate model names (verified active on Google AI Studio)
   static const List<String> _candidateModels = [
@@ -83,7 +83,7 @@ Jika "is_food": false, kembalikan format ini:
     String? responseText;
     String? lastError;
 
-    if (apiKey.isNotEmpty && apiKey != 'PASTE_GEMINI_API_KEY_ANDA_DI_SINI') {
+    if (apiKey.isNotEmpty) {
       final base64Image = base64Encode(imageBytes);
       final requestBody = jsonEncode({
         'contents': [
